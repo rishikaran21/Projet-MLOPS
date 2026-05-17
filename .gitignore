@@ -1,0 +1,24 @@
+# Données
+Data/
+*.csv
+
+# MLflow
+mlartifacts/
+mlruns/
+mlflow.db
+
+# Modèles
+models/
+*.pkl
+*.pt
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Divers
+.env
+.DS_Store
